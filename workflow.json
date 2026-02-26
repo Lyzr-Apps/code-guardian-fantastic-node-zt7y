@@ -1,0 +1,56 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Code Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "codeguard_agent",
+        "type": "Agent",
+        "label": "CodeGuard Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Review Report",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "codeguard_agent"
+      },
+      {
+        "source": "codeguard_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "codeguard_agent",
+      "agent_id": "69a01d7192d75158491bbb43",
+      "name": "CodeGuard",
+      "description": "Automated code review agent that analyzes JavaScript/TypeScript code, enforces coding standards (ESLint, Prettier, TypeScript best practices), suggests improvements, and reports quality metrics",
+      "agent_role": "Expert Code Review Analyst",
+      "agent_goal": "Analyze submitted code or pull request descriptions for JavaScript/TypeScript projects, identify coding standard violations, suggest improvements, provide quality metrics, and generate a comprehensive code review report",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "agent_type": "json",
+      "capabilities": {
+        "voice": false,
+        "image_output": false,
+        "file_output": false,
+        "tools": [],
+        "knowledge_base": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "codeguard": {
+      "agent_id": "69a01d7192d75158491bbb43",
+      "name": "CodeGuard",
+      "node_id": "codeguard_agent",
+      "agent_type": "json",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "capabilities": {
+        "voice": false,
+        "image_output": false,
+        "file_output": false,
+        "tools": [],
+        "knowledge_base": false
+      }
+    }
+  },
+  "rag_ids": {},
+  "schedules": {},
+  "created_at": "2026-02-26",
+  "status": "complete"
+}

@@ -1,0 +1,78 @@
+{
+  "agent_name": "CodeGuard",
+  "agent_id": "69a01d7192d75158491bbb43",
+  "description": "Automated code review agent that analyzes JavaScript/TypeScript code, enforces coding standards (ESLint, Prettier, TypeScript best practices), suggests improvements, and reports quality metrics",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "summary": "string",
+    "metrics": {
+      "quality": "number",
+      "maintainability": "number",
+      "readability": "number",
+      "security": "number",
+      "performance": "number"
+    },
+    "issues": [
+      {
+        "severity": "string",
+        "category": "string",
+        "message": "string",
+        "line": "string",
+        "suggestion": "string"
+      }
+    ],
+    "improvements": [
+      {
+        "title": "string",
+        "before": "string",
+        "after": "string",
+        "explanation": "string"
+      }
+    ],
+    "category_breakdown": {
+      "eslint": "number",
+      "prettier": "number",
+      "typescript": "number",
+      "security": "number",
+      "performance": "number"
+    }
+  },
+  "example_response": {
+    "overall_score": 0,
+    "summary": "Brief summary of the code review findings",
+    "metrics": {
+      "quality": 0,
+      "maintainability": 0,
+      "readability": 0,
+      "security": 0,
+      "performance": 0
+    },
+    "issues": [
+      {
+        "severity": "critical, warning, or info",
+        "category": "ESLint, Prettier, TypeScript, Security, or Performance",
+        "message": "Description of the issue",
+        "line": "Line reference or code snippet",
+        "suggestion": "How to fix the issue"
+      }
+    ],
+    "improvements": [
+      {
+        "title": "Title of the improvement",
+        "before": "Code before improvement",
+        "after": "Code after improvement",
+        "explanation": "Why this improvement matters"
+      }
+    ],
+    "category_breakdown": {
+      "eslint": 0,
+      "prettier": 0,
+      "typescript": 0,
+      "security": 0,
+      "performance": 0
+    }
+  }
+}
